@@ -1,0 +1,22 @@
+.center {
+  display: flex;
+  justify-content: center;   /* Horizontal centering */
+  align-items: center;       /* Vertical centering */
+  height: 30vh;             /* Full viewport height */
+  width: 100vw;              /* Full viewport width */
+  gap: 1rem;                 /* Optional spacing between items */
+}
+
+.center .login-container{
+    width: 200px;
+    height: auto;
+}
+
+.input{
+  padding: 10px;
+
+}
+.font-style{
+    color: #fff;
+
+}
